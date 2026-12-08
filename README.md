@@ -1,18 +1,29 @@
-# Supplementary Software: surface heat cost of urban sealing, 126 city-regions (1985–2025)
+# Revision analyses: climate controls and Lagrangian sources of the heat cost of sealing
 
-Run order (Python 3.13; numpy, pandas, xarray, rasterio, pystac-client, planetary-computer, lightgbm, scikit-learn, scipy, h5py, fsspec, matplotlib, python-docx). All data are read from the Microsoft Planetary Computer.
+These scripts add the analyses of the Nature Climate Change revision (Fig. 5, Extended Data Fig. 10,
+Supplementary Notes 4–5 and Supplementary Tables 18–20) to https://github.com/Cisco14k/SUHI_126_Cities.
+They start from the city-level total effects of Supplementary Table 1 and use only public data.
 
-1. cities.py; terraclimate.py (+ tc_fix.py) – city table, climate boxes
-2. static126.py; lcmap.py – WorldCover, DEM, GlobPOP, ESA CCI; LCMAP (US)
-3. landsat126.py @list – warm-season Landsat composites, four epochs (lsread.py)
-4. cells.py; backcast.py; validate_bc.py – cell tables, back-cast, validation
-5. cmip6.py; climate.py cmip6 – climate descriptors and NEX-GDDP-CMIP6 deltas
-6. city_dml.py; city_extra.py – within-city estimands and round-3 checks (lagged outcome, spillover, concordant dating)
-7. transfer.py build|six|continent zone|merge; transfer_nl.py – transfer tests, conformal intervals, nonlinear R-learner
-8. simulate.py; project.py – simulations; projections to 2100
-9. summarize.py; summarize2.py; figs.py; edfigs.py; build_ms2.py; build_si2.py; build_resp3.py
+| Order | Script | Does | Output |
+|---|---|---|---|
+| 1 | `parse_t1.py` | reads the 126 city effects and 95% CIs from Supplementary Table 1 (text export of the SI) | `t1.csv` |
+| 2 | `geocode.py` | matches city-regions to Natural Earth populated places (coordinates, POP_MAX) | `cities_geo.csv` |
+| 3 | `tc_extract.py` | TerraClimate monthly tmax, ppt, pet, aet, vpd, soil 1985–2021 per city box (Planetary Computer) | `tc_city.pkl` |
+| 4 | `climate_desc.py` | warm season, evaporative fraction, aridity index, epoch warming, trends, interannual EF range | `climate_desc.csv` |
+| 5 | `analyses.py` | calibrated pooling, population weighting, climate in space and time, bounds, moisture sensitivity, warming equivalence, arid tests | `results_new.json`, `analysis_table.csv` |
+| 6 | `lagrangian.py CITY ...` | 2-D ERA5 back-trajectories (100-m winds, 48 h, 2019 warm season) with WaterSip heat and moisture attribution | `lag/<city>.parquet` |
+| 7 | `lag_aggregate.py` | city Lagrangian descriptors and their meta-regression on the heat cost | `lag_city.csv`, `lag_results.json` |
+| 8 | `analyses_r4.py` | revision 4: epoch-mean AET/PET within cities, approximate power of a within-city moisture test, Lagrangian minimum detectable effects | `results_r4.json`, `epoch_moisture.csv` |
+| 9 | `tc_box.py 0.5`, `tc_box.py 2.0`; `LAG_YEAR=2018 LAG_DIR=lag2018 python lagrangian.py ...`; `analyses_r4b.py` | revision 4: climate-box sensitivity and the 2018 Lagrangian replication | `results_r4b.json` |
+| 10 | repository pipeline (`static126.py`, `landsat126.py`, `cells.py`, `backcast.py`) then `city_epoch.py` | revision 5: rebuild of the city × epoch effects from public data (GlobPOP omitted; unused by any estimand) | `rebuilt_city_epoch_effects.csv` |
+| 11 | `within5.py` | revision 5: within-city models of the epoch effects on AET/PET and temperature, city-cluster bootstrap with calibrated redraws; rebuild validation | `within5_raw.json`, `results_r5w.json` |
+| 12 | `analyses_r5.py`, `veg5.py` | revision 5: all candidate descriptors (Holm), zone robustness, vegetation of unsealed land | `results_r5.json`, `veg_unsealed.csv` |
+| 13 | `fig5_climate.py`, `edfig10.py` | Fig. 5 and Extended Data Fig. 10 (NPG palette, `figstyle.py`) | `figures/` |
 
-common.py holds paths and the 120-m grid; est.py the estimators; figstyle.py the NPG palette.
+Requirements: Python ≥3.10, numpy, pandas, scipy, statsmodels, xarray, zarr, adlfs, dask, pystac-client,
+planetary-computer, matplotlib, pyarrow. The ERA5 (`era5-pds`) and TerraClimate collections of the Microsoft Planetary
+Computer are read anonymously; ERA5 there ends in December 2020.
 
-Round 4: city_extra2.py (2-km location bins), summarize3.py (independent benchmark, Europe), build_ms3.py, build_si3.py, build_resp4.py.
-Round 5: city_extra3.py (CCI-dosed dating, lagged design in vegetated cells), summarize4.py, build_ms4.py, build_si4.py, build_resp5.py.
+The Lagrangian model is a simplified, two-dimensional diagnostic (no vertical motion, boundary-layer depth or
+precipitation). The land share of attributed moisture was specified in advance as its primary descriptor.
+Run it with about 1.5 GB memory per worker; one city-season takes 1–3 minutes.

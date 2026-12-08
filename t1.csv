@@ -1,0 +1,127 @@
+city,country,region,zone,total,lo,hi,direct,fd,rv,core,se
+Asmara,Eritrea,Africa,Temperate,-0.05,-0.11,0.0,-0.14,-0.02,0.02,0.01,0.02806122448979592
+Benin City,Nigeria,Africa,Tropical,0.41,0.37,0.45,-0.11,0.28,0.17,0.08,0.020408163265306128
+Conakry,Guinea,Africa,Tropical,0.37,0.25,0.48,-0.05,,0.05,0.16,0.0586734693877551
+Freetown,Sierra Leone,Africa,Tropical,0.46,0.39,0.54,-0.13,,0.1,0.08,0.03826530612244899
+Huambo,Angola,Africa,Temperate,-0.23,-0.26,-0.19,-0.3,-0.26,0.1,0.02,0.01785714285714286
+Ismailia,Egypt,Africa,Arid,0.03,-0.03,0.09,-0.15,0.13,0.01,0.02,0.030612244897959183
+Kinshasa,Congo (Kinshasa),Africa,Tropical,0.35,0.31,0.4,0.04,,0.12,0.07,0.022959183673469396
+Koforidua,Ghana,Africa,Tropical,0.45,0.41,0.48,-0.08,0.33,0.19,0.02,0.01785714285714286
+Lilongwe,Malawi,Africa,Temperate,-0.17,-0.19,-0.15,-0.26,,0.11,0.04,0.010204081632653064
+Luanda,Angola,Africa,Arid,0.19,0.17,0.22,0.0,,0.12,0.22,0.012755102040816323
+Maiduguri,Nigeria,Africa,Arid,-0.12,-0.17,-0.07,-0.32,-0.12,0.04,0.03,0.025510204081632654
+Maputo,Mozambique,Africa,Tropical,0.23,0.19,0.27,-0.04,0.21,0.09,0.15,0.020408163265306128
+Nouakchott,Mauritania,Africa,Arid,-0.11,-0.15,-0.08,-0.11,-0.07,0.05,0.03,0.017857142857142856
+Oran,Algeria,Africa,Arid,-0.46,-0.49,-0.42,-0.58,-0.47,0.19,0.05,0.01785714285714286
+Ouagadougou,Burkina Faso,Africa,Arid,-0.11,-0.13,-0.08,-0.23,-0.03,0.07,0.1,0.012755102040816327
+Rabat,Morocco,Africa,Temperate,-0.23,-0.28,-0.18,-0.49,-0.49,0.07,0.04,0.02551020408163266
+Yaoundé,Cameroon,Africa,Tropical,0.36,0.33,0.39,-0.1,,0.16,0.05,0.015306122448979591
+Yendi,Ghana,Africa,Tropical,-0.21,-0.27,-0.15,-0.35,-0.12,0.05,0.0,0.03061224489795919
+Ankara,Turkey,Asia,Temperate,-0.2,-0.23,-0.16,-0.29,-0.21,0.09,0.07,0.01785714285714286
+Chengdu,China,Asia,Temperate,0.68,0.64,0.72,0.32,0.85,0.3,0.17,0.020408163265306114
+Dammam,Saudi Arabia,Asia,Arid,-0.17,-0.2,-0.15,-0.25,-0.15,0.1,0.18,0.01275510204081633
+Faisalabad,Pakistan,Asia,Arid,0.25,0.23,0.28,-0.03,0.3,0.16,0.05,0.01275510204081633
+Hanoi,Vietnam,Asia,Temperate,0.62,0.59,0.64,0.43,0.72,0.32,0.07,0.012755102040816339
+Kashgar,China,Asia,Arid,0.35,0.28,0.42,-0.05,,0.08,0.02,0.035714285714285705
+Kolkata,India,Asia,Tropical,0.39,0.35,0.43,0.12,0.45,0.16,0.07,0.020408163265306128
+Kuwait City,Kuwait,Asia,Arid,-0.24,-0.28,-0.21,-0.28,-0.24,0.12,0.17,0.017857142857142867
+Lahore,Pakistan,Asia,Arid,0.12,0.1,0.15,-0.09,0.08,0.07,0.09,0.012755102040816323
+Lhasa,China,Asia,Continental,0.08,-0.08,0.24,-0.17,-0.16,0.01,0.03,0.0816326530612245
+Medan,Indonesia,Asia,Tropical,0.81,0.78,0.85,0.55,0.72,0.34,0.08,0.017857142857142846
+Mumbai,India,Asia,Tropical,0.18,0.13,0.22,-0.26,0.24,0.06,0.13,0.02295918367346939
+Nanjing,China,Asia,Temperate,0.66,0.63,0.68,0.28,0.85,0.36,0.13,0.012755102040816339
+Novosibirsk,Russia,Asia,Continental,0.42,0.36,0.48,-0.1,0.34,0.12,0.06,0.030612244897959183
+Qingdao,China,Asia,Temperate,0.59,0.56,0.61,0.26,0.87,0.3,0.29,0.01275510204081631
+Shenzhen,China,Asia,Temperate,0.54,0.52,0.57,0.21,0.75,0.34,0.28,0.01275510204081631
+Taipei,Taiwan,Asia,Temperate,0.64,0.61,0.67,0.16,0.52,0.33,0.11,0.015306122448979605
+Ulaanbaatar,Mongolia,Asia,Arid,-0.02,-0.07,0.03,-0.25,0.06,0.01,0.04,0.025510204081632654
+Belize City,Belize,C. Am. & Carib.,Tropical,0.44,0.32,0.57,-0.11,0.4,0.05,0.02,0.06377551020408162
+Bridgetown,Barbados,C. Am. & Carib.,Tropical,0.44,0.39,0.5,0.04,,0.13,0.12,0.028061224489795915
+Cancun,Mexico,C. Am. & Carib.,Tropical,0.7,0.63,0.77,0.24,0.6,0.16,0.05,0.03571428571428572
+Chihuahua,Mexico,C. Am. & Carib.,Arid,-0.38,-0.44,-0.31,-0.59,-0.46,0.09,0.05,0.03316326530612245
+La Ceiba,Honduras,C. Am. & Carib.,Tropical,0.48,0.37,0.59,-0.37,0.45,0.07,0.01,0.05612244897959183
+Nassau,The Bahamas,C. Am. & Carib.,Tropical,0.72,0.67,0.77,0.51,0.62,0.22,0.2,0.025510204081632647
+Oranjestad,Aruba,C. Am. & Carib.,Arid,0.14,0.1,0.18,0.01,-0.09,0.07,0.3,0.02040816326530612
+Puerto Limón,Costa Rica,C. Am. & Carib.,Tropical,1.01,0.86,1.15,0.36,,0.12,0.01,0.07397959183673468
+Quetzaltenango,Guatemala,C. Am. & Carib.,Temperate,0.41,0.32,0.5,-0.52,0.19,0.07,0.01,0.04591836734693878
+Saltillo,Mexico,C. Am. & Carib.,Arid,-0.29,-0.34,-0.24,-0.45,-0.36,0.09,0.04,0.02551020408163266
+San Luis (Guatemala),Guatemala,C. Am. & Carib.,Tropical,0.2,0.05,0.35,-0.5,-0.13,0.02,0.0,0.07653061224489796
+San Luis Potosí,Mexico,C. Am. & Carib.,Arid,-0.29,-0.35,-0.23,-0.51,-0.39,0.07,0.04,0.030612244897959176
+San Salvador,El Salvador,C. Am. & Carib.,Tropical,0.26,0.19,0.33,-0.51,0.1,0.06,0.03,0.03571428571428572
+Tampico,Mexico,C. Am. & Carib.,Tropical,0.32,0.25,0.39,-0.34,,0.07,0.06,0.03571428571428572
+Torreón,Mexico,C. Am. & Carib.,Arid,-0.06,-0.12,0.0,-0.46,-0.16,0.02,0.06,0.030612244897959183
+Tuxtla Gutiérrez,Mexico,C. Am. & Carib.,Tropical,-0.19,-0.24,-0.14,-0.71,-0.28,0.06,0.03,0.025510204081632647
+Willemstad,Curacao,C. Am. & Carib.,Tropical,0.17,0.12,0.21,-0.04,-0.03,0.06,0.19,0.02295918367346939
+Xalapa,Mexico,C. Am. & Carib.,Temperate,0.56,0.49,0.64,-0.43,0.41,0.11,0.02,0.03826530612244899
+Budapest,Hungary,Europe,Continental,0.35,0.32,0.38,-0.02,0.4,0.16,0.07,0.015306122448979591
+Copenhagen,Denmark,Europe,Temperate,0.58,0.55,0.61,0.27,0.45,0.3,0.13,0.015306122448979578
+Dublin,Ireland,Europe,Temperate,0.64,0.6,0.68,0.39,0.66,0.24,0.07,0.02040816326530614
+Frankfurt,Germany,Europe,Temperate,0.69,0.66,0.71,0.31,0.37,0.37,0.06,0.01275510204081631
+Geneva,Switzerland,Europe,Temperate,0.74,0.7,0.78,0.3,0.47,0.27,0.02,0.02040816326530614
+Hamburg,Germany,Europe,Temperate,0.83,0.8,0.86,0.27,0.62,0.35,0.03,0.015306122448979578
+Katowice,Poland,Europe,Continental,0.76,0.73,0.78,0.24,0.57,0.39,0.03,0.012755102040816339
+Kaunas,Lithuania,Europe,Continental,0.74,0.68,0.8,0.3,0.62,0.17,0.01,0.030612244897959183
+Kraków,Poland,Europe,Continental,0.66,0.63,0.7,0.35,0.61,0.27,0.02,0.017857142857142846
+Kyiv,Ukraine,Europe,Continental,0.69,0.65,0.73,0.14,0.44,0.26,0.05,0.020408163265306114
+Liège,Belgium,Europe,Temperate,0.7,0.67,0.73,0.42,0.59,0.34,0.03,0.015306122448979578
+Lyon,France,Europe,Temperate,0.54,0.5,0.57,0.13,0.38,0.24,0.06,0.017857142857142846
+Marseille,France,Europe,Temperate,0.14,0.11,0.18,-0.17,0.07,0.07,0.11,0.017857142857142856
+Oulu,Finland,Europe,Continental,0.92,0.83,1.01,0.16,0.86,0.15,0.0,0.04591836734693879
+Palermo,Italy,Europe,Temperate,0.14,0.1,0.17,-0.27,0.25,0.06,0.03,0.01785714285714286
+Samara,Russia,Europe,Continental,0.58,0.53,0.63,0.04,0.44,0.17,0.04,0.025510204081632647
+Skopje,North Macedonia,Europe,Temperate,0.16,0.11,0.21,-0.12,0.29,0.05,0.02,0.02551020408163265
+Sofia,Bulgaria,Europe,Temperate,0.32,0.27,0.37,-0.09,0.4,0.11,0.04,0.025510204081632647
+Bakersfield,United States of America,Northern America,Arid,0.1,0.01,0.18,-0.16,0.07,0.02,0.09,0.04336734693877551
+Denver,United States of America,Northern America,Continental,0.25,0.22,0.28,0.01,0.0,0.12,0.19,0.015306122448979598
+Edmonton,Canada,Northern America,Continental,0.63,0.59,0.67,0.1,0.6,0.23,0.09,0.02040816326530614
+Louisville,United States of America,Northern America,Temperate,0.88,0.85,0.92,0.18,0.84,0.31,0.04,0.017857142857142873
+Memphis,United States of America,Northern America,Temperate,1.01,0.98,1.05,0.27,0.99,0.33,0.04,0.017857142857142873
+Milwaukee,United States of America,Northern America,Continental,0.7,0.67,0.73,0.33,0.47,0.34,0.13,0.015306122448979578
+Omaha,United States of America,Northern America,Continental,0.81,0.78,0.85,0.14,0.8,0.32,0.03,0.017857142857142846
+Pittsburgh,United States of America,Northern America,Continental,1.04,1.01,1.07,0.03,0.88,0.39,0.03,0.015306122448979605
+Raleigh,United States of America,Northern America,Temperate,0.99,0.96,1.02,0.23,1.03,0.39,0.01,0.015306122448979605
+Reno,United States of America,Northern America,Arid,-0.01,-0.1,0.09,-0.01,-0.31,0.0,0.05,0.04846938775510204
+Saskatoon,Canada,Northern America,Continental,0.28,0.23,0.33,-0.08,0.3,0.09,0.04,0.025510204081632654
+Toronto,Canada,Northern America,Continental,0.79,0.77,0.82,0.31,0.73,0.41,0.32,0.01275510204081631
+Tucson,United States of America,Northern America,Arid,-0.17,-0.2,-0.14,-0.28,-0.23,0.08,0.11,0.015306122448979591
+Vancouver,Canada,Northern America,Temperate,0.88,0.83,0.92,0.28,0.8,0.27,0.11,0.02295918367346941
+Victoria,Canada,Northern America,Temperate,0.98,0.88,1.08,0.21,1.16,0.15,0.02,0.05102040816326532
+Virginia Beach,United States of America,Northern America,Temperate,0.76,0.72,0.79,0.29,0.57,0.3,0.07,0.017857142857142873
+Washington DC,United States of America,Northern America,Temperate,1.01,0.99,1.04,0.01,0.86,0.42,0.06,0.012755102040816339
+Yellowknife,Canada,Northern America,Continental,0.47,0.43,0.51,0.22,0.2,0.16,0.0,0.020408163265306128
+Albury,Australia,Oceania,Temperate,0.21,0.13,0.29,0.02,0.11,0.04,0.02,0.04081632653061224
+Ballarat,Australia,Oceania,Temperate,0.32,0.26,0.38,0.1,0.3,0.08,0.02,0.030612244897959183
+Bowen,Australia,Oceania,Tropical,0.42,0.36,0.48,0.02,0.38,0.11,0.0,0.030612244897959183
+Christchurch,New Zealand,Oceania,Temperate,0.39,0.35,0.43,0.09,,0.14,0.06,0.020408163265306128
+Coffs Harbour,Australia,Oceania,Temperate,0.79,0.72,0.87,0.24,0.6,0.16,0.0,0.03826530612244899
+Dunedin,New Zealand,Oceania,Temperate,0.59,0.5,0.68,0.35,,0.1,0.01,0.04591836734693879
+Gisborne,New Zealand,Oceania,Temperate,0.66,0.45,0.86,0.32,,0.05,0.0,0.10459183673469387
+Invercargill,New Zealand,Oceania,Temperate,0.53,0.48,0.57,0.35,,0.17,0.01,0.02295918367346938
+Kimbe,Papua New Guinea,Oceania,Tropical,0.96,0.8,1.12,0.66,,0.09,0.0,0.08163265306122451
+Launceston,Australia,Oceania,Temperate,0.43,0.36,0.5,-0.04,0.48,0.09,0.01,0.03571428571428572
+Madang,Papua New Guinea,Oceania,Tropical,1.1,0.87,1.33,1.27,1.6,0.08,0.0,0.11734693877551022
+Mildura,Australia,Oceania,Arid,-0.07,-0.14,0.0,-0.26,-0.2,0.02,0.01,0.03571428571428572
+Mount Hagen,Papua New Guinea,Oceania,Temperate,0.6,0.43,0.78,0.69,0.17,0.06,0.0,0.0892857142857143
+Nowra,Australia,Oceania,Temperate,0.92,0.86,0.98,0.19,0.82,0.22,0.0,0.030612244897959183
+Port Macquarie,Australia,Oceania,Temperate,0.81,0.73,0.9,0.14,0.64,0.14,0.01,0.043367346938775524
+Port Moresby,Papua New Guinea,Oceania,Tropical,0.49,0.41,0.57,0.06,0.45,0.09,0.01,0.04081632653061224
+Shepparton,Australia,Oceania,Temperate,0.11,0.04,0.19,-0.04,-0.14,0.02,0.01,0.03826530612244898
+Wailuku,United States of America,Oceania,Tropical,0.2,0.1,0.3,0.06,,0.03,0.03,0.0510204081632653
+Arequipa,Peru,South America,Arid,-0.1,-0.21,0.0,-0.54,-0.29,0.02,0.03,0.05357142857142857
+Encarnación,Paraguay,South America,Temperate,0.45,0.37,0.53,-0.29,0.52,0.09,0.02,0.040816326530612256
+Fortaleza,Brazil,South America,Tropical,0.25,0.2,0.29,-0.26,0.15,0.09,0.1,0.02295918367346938
+Goiânia,Brazil,South America,Tropical,0.08,0.05,0.11,-0.23,-0.03,0.04,0.1,0.015306122448979591
+Iquitos,Peru,South America,Tropical,1.13,1.01,1.25,0.55,0.54,0.14,0.01,0.061224489795918366
+La Paz,Bolivia,South America,Polar,-0.2,-0.28,-0.12,-0.32,-0.29,0.05,0.05,0.040816326530612256
+Maceió,Brazil,South America,Tropical,0.36,0.31,0.41,-0.16,0.47,0.11,0.04,0.025510204081632647
+Natal,Brazil,South America,Tropical,0.3,0.24,0.35,-0.25,,0.08,0.06,0.028061224489795915
+Pereira,Colombia,South America,Tropical,0.74,0.68,0.8,0.24,0.49,0.19,0.02,0.030612244897959183
+Porto Alegre,Brazil,South America,Temperate,0.75,0.71,0.78,0.05,0.59,0.27,0.09,0.017857142857142873
+Punta Arenas,Chile,South America,Temperate,-0.08,-0.17,0.02,-0.51,-0.47,0.01,0.02,0.04846938775510204
+Recife,Brazil,South America,Tropical,0.72,0.68,0.76,0.07,0.69,0.27,0.09,0.020408163265306114
+Resistencia,Argentina,South America,Temperate,0.34,0.28,0.39,-0.36,0.27,0.09,0.03,0.028061224489795915
+Rosario,Argentina,South America,Temperate,-0.18,-0.23,-0.14,-0.59,-0.22,0.06,0.04,0.02295918367346939
+Salta,Argentina,South America,Temperate,-0.09,-0.14,-0.03,-0.39,-0.16,0.03,0.03,0.028061224489795922
+San Luis (Argentina),Argentina,South America,Arid,-0.23,-0.3,-0.17,-0.67,-0.36,0.06,0.01,0.033163265306122444
+São Luís,Brazil,South America,Tropical,0.51,0.46,0.57,-0.19,0.46,0.15,0.08,0.0280612244897959
+Temuco,Chile,South America,Temperate,0.29,0.22,0.36,-0.25,0.13,0.07,0.02,0.03571428571428571
